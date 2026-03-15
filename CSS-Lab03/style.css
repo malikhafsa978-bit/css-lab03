@@ -1,0 +1,257 @@
+body{
+    font-family: Arial;
+    background-color:#f4f4f4;
+}
+
+p{
+    color:blue;
+}
+p{
+color:blue;
+}
+
+.special{
+color:red;
+}
+
+#box{
+background:yellow;
+padding:10px;
+}
+
+*{
+margin:5px;
+}
+
+h1{
+text-align:center;
+}
+input[type="text"]{
+border:2px solid blue;
+}
+
+a[href]{
+color:green;
+}
+
+a[href*="google"]{
+font-weight:bold;
+}
+div p{
+color:purple;
+}
+
+ul > li{
+color:orange;
+}
+
+h1 + p{
+font-size:20px;
+}
+
+h1 ~ ul{
+background:#eee;
+}
+a:hover{
+color:red;
+}
+
+a:visited{
+color:purple;
+}
+
+input:focus{
+border:3px solid green;
+}
+
+li:first-child{
+color:red;
+}
+
+li:nth-child(2){
+font-weight:bold;
+}
+p::first-letter{
+font-size:30px;
+color:red;
+}
+
+p::before{
+content:"★ ";
+color:gold;
+}
+.font1{
+font-family:'Poppins';
+}
+
+.font2{
+font-family:'Roboto';
+}
+
+.font3{
+font-family:'Playfair Display';
+}
+
+.align{
+text-align:center;
+}
+
+.transform{
+text-transform:uppercase;
+}
+
+.shadow{
+text-shadow:2px 2px 5px gray;
+}
+.bg1{
+background:red;
+height:150px;
+}
+
+.bg2{
+background:url('../images/bg.jpg');
+background-size:cover;
+height:150px;
+}
+
+.bg3{
+background:linear-gradient(red, yellow);
+height:150px;
+}
+
+.bg4{
+background:radial-gradient(circle, blue, white);
+height:150px;
+}
+.img1{
+width:200px;
+border-radius:10px;
+}
+
+.img2{
+width:200px;
+border-radius:50%;
+}
+
+.img3{
+width:200px;
+filter:grayscale(100%);
+}
+
+.img1:hover{
+transform:scale(1.1);
+transition:0.5s;
+}
+button{
+padding:10px 20px;
+margin:10px;
+}
+
+.btn1{
+background:blue;
+color:white;
+}
+
+.btn2{
+background:linear-gradient(red,orange);
+color:white;
+}
+
+.btn3{
+box-shadow:3px 3px 10px gray;
+}
+
+button:hover{
+transform:scale(1.1);
+transition:0.3s;
+}
+
+button:disabled{
+background:gray;
+}
+input, select{
+display:block;
+margin:10px;
+padding:10px;
+border:2px solid #ccc;
+}
+
+input:focus{
+border-color:blue;
+}
+
+button{
+background:green;
+color:white;
+padding:10px;
+}
+.card{
+width:250px;
+border:1px solid #ddd;
+padding:15px;
+box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+.card:hover{
+transform:translateY(-10px);
+transition:0.4s;
+}
+.nav{
+list-style:none;
+display:flex;
+background:black;
+}
+
+.nav li{
+margin:10px;
+}
+
+.nav a{
+color:white;
+text-decoration:none;
+}
+
+.nav a:hover{
+color:yellow;
+}
+.box{
+width:100px;
+height:100px;
+background:red;
+margin:20px;
+}
+
+.rotate:hover{
+transform:rotate(45deg);
+}
+
+.scale:hover{
+transform:scale(1.5);
+}
+
+.translate:hover{
+transform:translateX(50px);
+}
+.gradient-text{
+background:linear-gradient(red,blue);
+
+color:transparent;
+}
+
+.loader{
+width:40px;
+height:40px;
+border:5px solid gray;
+border-top:5px solid blue;
+border-radius:50%;
+animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+100%{
+transform:rotate(360deg);
+}
+}
+
+
+
